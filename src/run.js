@@ -48,8 +48,7 @@ export async function runAll(config, { dir, log, engines = ENGINES, allowPaid = 
         try {
           Object.assign(record, await engine.ask(question, { model, location: config.location }));
           totals.answered++;
-          // A CLI's cost is an estimate covered by its plan, so only API calls count as billed.
-          if (engine.keyName) totals.costUsd += record.costUsd ?? 0;
+          totals.costUsd += record.costUsd ?? 0;
           failures = 0;
         } catch (error) {
           record.error = error.message;
