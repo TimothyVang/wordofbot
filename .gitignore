@@ -1,0 +1,6 @@
+node_modules/
+/.wordofbot/
+/wordofbot.json
+/report.html
+.env*
+*.log

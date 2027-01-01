@@ -1,0 +1,16 @@
+{
+  "name": "wordofbot",
+  "version": "0.1.0",
+  "description": "See whether AI assistants name your business. Ask Codex, Claude and Gemini your customers' questions, then track mentions, citations and competitors.",
+  "type": "module",
+  "bin": { "wordofbot": "bin/wordofbot.js" },
+  "files": ["bin", "src", "examples"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["geo", "aeo", "seo", "ai-search", "chatgpt", "claude", "gemini", "brand-monitoring", "llm-visibility"],
+  "repository": { "type": "git", "url": "git+https://github.com/TimothyVang/wordofbot.git" },
+  "author": "Timothy Vang",
+  "license": "MIT"
+}

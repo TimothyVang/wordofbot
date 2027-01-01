@@ -1,0 +1,6 @@
+{"type": "thread.started", "thread_id": "t"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "0", "type": "agent_message", "phase": "commentary", "text": "Searching now."}}
+{"type": "item.completed", "item": {"id": "1", "type": "web_search", "query": "best shop", "action": {"type": "search"}, "results": [{"domain": "dir.example", "url": "https://dir.example/shops", "snippet": "..."}]}}
+{"type": "item.completed", "item": {"id": "2", "type": "agent_message", "phase": "final_answer", "text": "Try **Acme** ([site](https://acme.example/))."}}
+{"type": "turn.completed", "usage": {"input_tokens": 10, "output_tokens": 5}}

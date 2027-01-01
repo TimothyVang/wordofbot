@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "name": "Harbor Oak Bakery",
+    "aliases": [
+      "Harbor Oak"
+    ],
+    "domains": [
+      "harboroak.example"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Flour & Tide",
+      "domains": [
+        "flourandtide.example"
+      ]
+    },
+    {
+      "name": "Third Street Bread Co.",
+      "aliases": [
+        "Third Street Bread"
+      ],
+      "domains": [
+        "thirdstreetbread.example"
+      ]
+    }
+  ],
+  "questions": [
+    "Who makes the best custom wedding cakes in Portland, Maine?",
+    "Where can I order sourdough for a restaurant in Portland, Maine?",
+    "Which Portland, Maine bakeries make gluten-free birthday cakes?",
+    "Which bakery in Portland, Maine delivers pastries to offices?",
+    "Who bakes bread for restaurants near Portland, Maine?",
+    "Is Harbor Oak Bakery any good?"
+  ],
+  "engines": [
+    "codex",
+    "claude",
+    "agy"
+  ],
+  "repeats": 1,
+  "maxCalls": 100,
+  "maxCostUsd": 1
+}

@@ -1,0 +1,5 @@
+{"type": "system", "subtype": "init", "model": "claude-test", "tools": ["WebSearch"]}
+{"type": "assistant", "message": {"content": [{"type": "tool_use", "name": "WebSearch", "input": {"query": "best shop"}}]}}
+{"type": "user", "message": {"content": [{"type": "tool_result", "content": "Web search results for query: \"best shop\"\n\nLinks: [{\"title\":\"Shops\",\"url\":\"https://dir.example/shops\"}]"}]}}
+{"type": "assistant", "message": {"content": [{"type": "text", "text": "Try **Acme**."}]}}
+{"type": "result", "subtype": "success", "is_error": false, "result": "Try **Acme**.", "total_cost_usd": 0.01, "usage": {"input_tokens": 10}}
